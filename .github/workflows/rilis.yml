@@ -1,0 +1,24 @@
+name: Rilis
+
+# Cabang rilis/v* dikirim oleh workflow di repo aplikasi, lalu dihapus setelah rilisnya terbit.
+on:
+  push:
+    branches: ['rilis/v*']
+
+permissions:
+  contents: write
+
+jobs:
+  terbitkan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag=${GITHUB_REF_NAME#rilis/}
+          jq -r '"\(.sha256)  rilis/buna-companion.apk"' rilis/update.json | sha256sum --check
+          gh release create "$tag" rilis/buna-companion.apk rilis/update.json \
+            --target main --title "BUNA Companion ${tag#v}" --notes-file rilis/catatan.md --latest
+          git push origin --delete "$GITHUB_REF_NAME"
