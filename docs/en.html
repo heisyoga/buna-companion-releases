@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BUNA Companion Guide</title>
+<meta name="description" content="How to install, use, and update BUNA Companion on cashier devices.">
+<link rel="alternate" hreflang="id" href="index.html">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><div><a href="#">BUNA Companion</a><a href="#install">Install</a><a href="#use">Use</a><a href="#update">Update</a><a href="#help">Help</a><a href="index.html" lang="id">Bahasa Indonesia</a></div></nav>
+
+<header>
+<h1>Every coffee counts.</h1>
+<p>Cashiers keep using Olsera. BUNA Companion takes care of member points.</p>
+<a class="button" href="https://github.com/heisyoga/buna-companion-releases/releases/latest/download/buna-companion.apk">Download the app</a>
+<small>Android 11 or later. Requires a BUNA staff account. The app is in Indonesian.</small>
+</header>
+
+<section>
+<div class="grid shots">
+<div><img src="img/olsera.png" width="540" height="1200" alt="Olsera POS with the floating BUNA button at the lower right"><h3>Always within reach.</h3><p>One button above Olsera.</p></div>
+<div><img src="img/olsera-panel.png" width="540" height="1200" alt="BUNA Squad panel open on top of Olsera POS"><h3>Ready to serve.</h3><p>Find members without switching apps.</p></div>
+<div><img src="img/member.png" width="540" height="1200" alt="Member screen showing 12 points"><h3>Know every member.</h3><p>Points and rewards at a glance.</p></div>
+</div>
+<small>Names, numbers, and transactions shown are sample data.</small>
+</section>
+
+<section>
+<h2>BUNA Squad rules.</h2>
+<p class="lead">The same at every store, calculated automatically.</p>
+<div class="grid">
+<div class="card"><strong>1 point</strong><p>for every transaction of at least Rp35,000</p></div>
+<div class="card"><strong>10 points</strong><p>redeem one free drink</p></div>
+<div class="card"><strong>2 months</strong><p>until each point expires</p></div>
+<div class="card"><strong>Birthdays</strong><p>one drink and one food item, once a year</p></div>
+</div>
+</section>
+
+<section id="install">
+<h2>Install once.</h2>
+<p class="lead">Use a device that already has Olsera POS.</p>
+<ol class="steps">
+<li><h3>Download and open the APK</h3><p>Tap Download the app on this page. If Android asks to allow installs from your browser, allow it.</p></li>
+<li><h3>Sign in</h3><p>Enter the store code, username, and password from your manager.</p></li>
+<li><h3>Allow display over other apps</h3><p>In BUNA, open Pengaturan (Settings) and tap Tampil di atas aplikasi lain. This puts the BUNA button above Olsera.</p></li>
+<li><h3>Turn on automatic reading</h3><p>Tap Baca pembayaran otomatis, read the explanation, then enable BUNA in Accessibility. Without it, cashiers can still type in receipt details.</p></li>
+</ol>
+<details><summary>Accessibility won’t allow BUNA?</summary><p>Since Android 13, apps downloaded from a browser are restricted. Open BUNA’s app info in Android Settings, tap the three-dot menu at the top right, choose Allow restricted settings, then try again.</p></details>
+</section>
+
+<section id="use">
+<h2>Use it with every order.</h2>
+<p class="lead">Take payment in Olsera as usual, then open the BUNA button.</p>
+<img class="wide" src="img/alur.en.svg" alt="Four steps: pay in Olsera, read automatically, cashier confirms, points added.">
+<ol class="steps">
+<li><h3>Choose the member</h3><p>Search by phone number, name, or last 4 digits. Make sure it is the right person. Not registered yet? Tap Daftarkan member.</p></li>
+<li><h3>Compare with the receipt</h3><p>Once paid, the order number and amount appear in the panel. If they don’t, tap Input struk.</p></li>
+<li><h3>Confirm</h3><p>The server checks the order and records the point. Each order counts only once.</p></li>
+</ol>
+<h3>Redeeming a reward</h3>
+<p>Choose the member, then the reward, before paying in Olsera. Follow the voucher instructions on screen, complete the order, then tap Selesaikan reward. Rewards appear only when enabled for the store.</p>
+</section>
+
+<section id="update">
+<h2>Always up to date.</h2>
+<p class="lead">The app tells you when an update is available.</p>
+<ol class="steps">
+<li><h3>Tap Perbarui</h3><p>The notice appears on the Kasir (Cashier) screen. Finish the current order first.</p></li>
+<li><h3>Allow the installation</h3><p>Only for the first update, Android asks to let BUNA install apps. Return to BUNA and tap Perbarui again.</p></li>
+<li><h3>Approve, then reopen</h3><p>Your data and account stay in place.</p></li>
+</ol>
+<p>To check yourself, open Pengaturan and tap Periksa pembaruan. You can also see <a href="https://github.com/heisyoga/buna-companion-releases/releases">all versions</a>.</p>
+</section>
+
+<section id="help">
+<h2>Help.</h2>
+<details><summary>The internet drops while serving</summary><p>Orders are saved on the device and sent once it reconnects. Check their status in Riwayat (History). Points are added after the server checks them.</p></details>
+<details><summary>The BUNA button doesn’t appear</summary><p>Open BUNA and turn on Panel di atas Olsera on the Kasir screen. Make sure display over other apps is still allowed.</p></details>
+<details><summary>A transaction earned no point</summary><p>It may be under Rp35,000, or the order may already be recorded. For the Ditinjau (In review) status, contact your manager.</p></details>
+<details><summary>Forgotten password</summary><p>Ask your manager or BUNA administrator to reset it.</p></details>
+<details><summary>What does BUNA read from Olsera?</summary><p>Only four things from the payment complete screen: order number, amount paid, change, and the customer’s WhatsApp number. BUNA does not read passwords, PINs, or card numbers, and never presses any buttons.</p></details>
+</section>
+
+<footer>Property of BUNA, for BUNA stores only. Olsera is a trademark of its owner and is not affiliated with this app.</footer>
+</body>
+</html>
